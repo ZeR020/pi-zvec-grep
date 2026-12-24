@@ -1,0 +1,46 @@
+#1 src/quota.ts:2-5
+2	function renewLease(lease: Lease, windowMs: number): Lease {
+
+#2 docs/manual.rst:1-4
+1	ZQHEADINGPROBE rst title
+
+#3 src/symbol.ts:3
+3	ZQHEADINGPROBE = 'rolling quota lease renewal window'
+
+#4 docs/guide.md:1-3
+heading: ZQHEADINGPROBE guide
+heading_level: 1
+1	# ZQHEADINGPROBE guide
+
+#5 docs/notes.txt:1-3
+1	ZQHEADINGPROBE plain text file
+
+#6 src/quota.ts:6
+6	function caller(): Lease { return renewLease({ id: 'a', expiresAt: 0 }, 60_000); }
+
+#7 docs/guide.md:5-7
+heading: Section: with colon
+heading_level: 2
+scope: ZQHEADINGPROBE guide
+5	## Section: with colon
+
+#8 src/quota.ts:1
+1	interface Lease { readonly id: string; readonly expiresAt: number; }
+
+#9 docs/guide.md:9-11
+heading: Deep heading
+heading_level: 3
+scope: ZQHEADINGPROBE guide::Section: with colon
+9	### Deep heading
+
+#10 src/quota.ts:1
+1	readonly id: string
+
+#11 docs/guide.md:15-21
+heading: Tab	heading inside text
+heading_level: 2
+scope: ZQHEADINGPROBE guide
+15	## Tab	heading inside text
+
+#12 src/quota.ts:1
+1	readonly expiresAt: number

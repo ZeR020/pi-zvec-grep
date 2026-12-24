@@ -1,0 +1,28 @@
+name: Feature request
+description: Suggest an improvement to pi-zvec-grep
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What are you trying to do, and why is current behavior insufficient?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Describe the smallest change that would solve the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: e.g., ordinary grep/read, existing zg filters, or /zg settings.
+  - type: markdown
+    attributes:
+      value: |
+        Keep privacy and safety boundaries in mind: local-only embeddings, trusted projects, no host/PATH fallback, and explicit confirmation for destructive actions.

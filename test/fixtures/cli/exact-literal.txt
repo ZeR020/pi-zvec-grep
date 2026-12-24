@@ -1,0 +1,2 @@
+src/unicode.ts
+  1: // café 中文 needle:colon value

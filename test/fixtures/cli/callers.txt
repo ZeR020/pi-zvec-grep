@@ -1,0 +1,9 @@
+calleeFn  src/calls.ts:2
+  Callers:
+    callerFn  src/calls.ts:3
+      call at src/calls.ts:3:45
+
+calleeFn  src/other.ts:2
+  Callers:
+    helperFn  src/other.ts:1
+      call at src/other.ts:1:37

@@ -1,0 +1,7 @@
+src/calls.ts
+  2: export function calleeFn(): number { return 1; }
+  3: export function callerFn(): number { return calleeFn(); }
+
+src/other.ts
+  1: export function helperFn() { return calleeFn(); }
+  2: export function calleeFn() { return 2; }
