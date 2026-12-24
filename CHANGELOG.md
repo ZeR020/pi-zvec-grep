@@ -2,9 +2,9 @@
 
 Notable user-facing changes to `pi-zvec-grep`. Versions follow [Semantic Versioning](https://semver.org/).
 
-## 0.1.0 — Unreleased
+## 0.1.0 — 2026-12-24
 
-First release candidate. See [release notes](docs/releases/v0.1.0.md) for installation, compatibility and verification details.
+Initial release. See [release notes](docs/releases/v0.1.0.md) for installation, compatibility and verification details.
 
 ### Added
 

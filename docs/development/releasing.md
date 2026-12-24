@@ -73,7 +73,7 @@ pi install git:github.com/ZeR020/pi-zvec-grep@v0.1.0
 
 ## npm badges
 
-Once the scoped package is public, verify its version and repository, then replace the first two README badges with these live links. Check that monthly download data is available before switching the second badge.
+After releasing a new version, verify that the registry returns that exact version and repository. Badge images and the npm website can lag behind the registry; if the package is too new, wait. Include these live links in the README. Check that monthly download data is available before including the second badge.
 
 ```md
 [![npm version](https://img.shields.io/npm/v/@zer020/pi-zvec-grep?logo=npm)](https://www.npmjs.com/package/@zer020/pi-zvec-grep) [![npm downloads](https://img.shields.io/npm/dm/@zer020/pi-zvec-grep)](https://www.npmjs.com/package/@zer020/pi-zvec-grep)
