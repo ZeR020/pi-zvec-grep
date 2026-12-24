@@ -1,6 +1,6 @@
 # pi-zvec-grep
 
-[![npm version](https://img.shields.io/npm/v/%40zer020%2Fpi-zvec-grep?logo=npm)](https://www.npmjs.com/package/@zer020/pi-zvec-grep) [![npm downloads](https://img.shields.io/npm/dm/%40zer020%2Fpi-zvec-grep)](https://www.npmjs.com/package/@zer020/pi-zvec-grep) [![Pi package](https://img.shields.io/badge/Pi-package-7656d6)](https://link.pi.dev/packages) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![npm version](https://img.shields.io/npm/v/%40zer020%2Fpi-zvec-grep?logo=npm)](https://www.npmjs.com/package/@zer020/pi-zvec-grep) [![npm downloads](https://img.shields.io/npm/dm/%40zer020%2Fpi-zvec-grep)](https://www.npmjs.com/package/@zer020/pi-zvec-grep) [![Pi package](https://img.shields.io/badge/Pi-package-7656d6)](https://pi.dev/packages) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 Find code by what it does, then trace which functions call it. This extension gives [Pi](https://pi.dev/) a `zg` search tool backed by [zvec-grep](https://github.com/zvec-ai/zvec-grep). It builds a local index on demand, not when Pi starts.
 
