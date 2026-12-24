@@ -10,10 +10,9 @@ Find code by what it does, then trace which functions call it. This extension gi
 
 **Requirements:** Node.js 24 or later, Git, and Pi on Linux or WSL2. The extension includes `@zvec/zvec-grep@0.3.1` as a dependency. You don't need a global `zg` installation.
 
-### 1. Install from GitHub
 ### 1. Install the package
 
-With npm (the published package may need a few minutes to appear):
+With npm:
 
 ```sh
 pi install npm:@zer020/pi-zvec-grep@0.1.0
