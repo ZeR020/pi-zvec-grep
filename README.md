@@ -1,6 +1,6 @@
 # pi-zvec-grep
 
-[![npm: not published](https://img.shields.io/badge/npm-not_published-lightgrey?logo=npm)](#quick-start) [![npm downloads: unavailable](https://img.shields.io/badge/npm_downloads-n%2Fa-lightgrey)](#quick-start) [![Pi package](https://img.shields.io/badge/Pi-package-7656d6)](https://pi.dev/packages) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![npm version](https://img.shields.io/npm/v/%40zer020%2Fpi-zvec-grep?logo=npm)](https://www.npmjs.com/package/@zer020/pi-zvec-grep) [![npm downloads](https://img.shields.io/npm/dm/%40zer020%2Fpi-zvec-grep)](https://www.npmjs.com/package/@zer020/pi-zvec-grep) [![Pi package](https://img.shields.io/badge/Pi-package-7656d6)](https://link.pi.dev/packages) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 Find code by what it does, then trace which functions call it. This extension gives [Pi](https://pi.dev/) a `zg` search tool backed by [zvec-grep](https://github.com/zvec-ai/zvec-grep). It builds a local index on demand, not when Pi starts.
 
@@ -11,12 +11,21 @@ Find code by what it does, then trace which functions call it. This extension gi
 **Requirements:** Node.js 24 or later, Git, and Pi on Linux or WSL2. The extension includes `@zvec/zvec-grep@0.3.1` as a dependency. You don't need a global `zg` installation.
 
 ### 1. Install from GitHub
+### 1. Install the package
 
-Install the tagged release from GitHub. The npm name for this project is **`@zer020/pi-zvec-grep`**. The unscoped `pi-zvec-grep` on npm is a different project.
+With npm (the published package may need a few minutes to appear):
+
+```sh
+pi install npm:@zer020/pi-zvec-grep@0.1.0
+```
+
+Or install the tagged release from GitHub:
 
 ```sh
 pi install git:github.com/ZeR020/pi-zvec-grep@v0.1.0
 ```
+
+The unscoped `pi-zvec-grep` on npm belongs to a different project.
 
 Start a new Pi session in a project you trust. Open `/zg` to inspect settings and storage without building an index.
 

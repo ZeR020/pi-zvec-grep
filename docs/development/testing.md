@@ -54,7 +54,6 @@ Covers:
 
 The [npm publishing workflow](../../.github/workflows/release.yml) is separate from CI. It runs only for published stable GitHub Releases in the upstream repository. See [Releasing](releasing.md) for the required checks and approval.
 
-## Current `v0.1.0` candidate verification status
+## Platform coverage
 
-- Installation and upgrade acceptance have **not** been executed for this `v0.1.0` candidate yet.
-- Windows, macOS, and native Linux outside WSL2 have not been validated.
+Installation and upgrade acceptance remain unexecuted. Windows, macOS, and native Linux outside WSL2 have not been validated. Test GitHub installation and upgrades against new releases before making additional compatibility claims.
