@@ -1,0 +1,72 @@
+#1 src/quota.ts:2-5
+symbol: [function] renewLease
+  2: function renewLease(lease: Lease, windowMs: number): Lease {
+  3:   // ZQHEADINGPROBE rolling quota lease renewal window
+  4:   return { id: lease.id, expiresAt: lease.expiresAt + windowMs };
+  5: }
+
+#2 docs/manual.rst:1-4
+  1: ZQHEADINGPROBE rst title
+  2: ===================
+  3: 
+  4: Rolling quota lease renewal window body paragraph.
+
+#3 src/symbol.ts:3-3
+symbol: [value] ZQHEADINGPROBE
+  3: ZQHEADINGPROBE = 'rolling quota lease renewal window'
+
+#4 docs/guide.md:1-3
+heading: ZQHEADINGPROBE guide
+heading_level: 1
+  1: # ZQHEADINGPROBE guide
+  2: 
+  3: Rolling quota lease renewal window overview paragraph.
+
+#5 docs/notes.txt:1-3
+  1: ZQHEADINGPROBE plain text file
+  2: heading: this line looks like metadata
+  3: heading_level: 3
+
+#6 src/quota.ts:6-6
+symbol: [function] caller
+  6: function caller(): Lease { return renewLease({ id: 'a', expiresAt: 0 }, 60_000); }
+
+#7 docs/guide.md:5-7
+heading: Section: with colon
+heading_level: 2
+scope: ZQHEADINGPROBE guide
+  5: ## Section: with colon
+  6: 
+  7: Rolling quota lease renewal window details for the colon heading.
+
+#8 src/quota.ts:1-1
+symbol: [interface] Lease
+  1: interface Lease { readonly id: string; readonly expiresAt: number; }
+
+#9 docs/guide.md:9-11
+heading: Deep heading
+heading_level: 3
+scope: ZQHEADINGPROBE guide::Section: with colon
+  9: ### Deep heading
+  10: 
+  11: Rolling quota lease renewal window details for the deep heading.
+
+#10 src/quota.ts:1-1
+symbol: [value] id scope: Lease
+  1: readonly id: string
+
+#11 docs/guide.md:15-21
+heading: Tab	heading inside text
+heading_level: 2
+scope: ZQHEADINGPROBE guide
+  15: ## Tab	heading inside text
+  16: 
+  17: Rolling quota lease renewal window details for the padded heading.
+  18: 
+  19: ```ts
+  20: const inFence = "ZQHEADINGPROBE fence text";
+  21: ```
+
+#12 src/quota.ts:1-1
+symbol: [value] expiresAt scope: Lease
+  1: readonly expiresAt: number

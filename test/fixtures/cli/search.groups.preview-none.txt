@@ -1,0 +1,12 @@
+-- query 1/2: calleeFn --
+
+#1 src/other.ts:2
+2	function calleeFn() { return 2; }
+
+#2 src/calls.ts:2
+2	function calleeFn(): number { return 1; }
+
+-- query 2/2: callsMarker --
+
+#1 src/calls.ts:1
+1	callsMarker = "zqcallscapture"

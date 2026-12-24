@@ -1,0 +1,55 @@
+name: Bug report
+description: Report a reproducible problem with pi-zvec-grep (do not report security vulnerabilities here)
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Remove credentials, private source code and identifying paths. If this is a security issue, [report it privately](https://github.com/ZeR020/pi-zvec-grep/security/advisories/new) instead.
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the unexpected behavior and include any `ZG_*` error code.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Install or load pi-zvec-grep ...
+        2. Run zg operation or /zg action ...
+        3. Observe error ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Environment
+      description: pi-zvec-grep version/tag, Pi version, Node.js version, OS/WSL version
+      placeholder: "v0.1.0, Pi 1.10.0, Node 24.x, Linux / WSL2"
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Execution mode
+      options:
+        - Direct mode (default)
+        - Warm mode (opt-in)
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: shell
+    attributes:
+      label: Configured shell (optional, redacted)
+      description: e.g., default bash, zsh, or custom shell wrapper (remove private paths/env values)

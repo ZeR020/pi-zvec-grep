@@ -1,0 +1,14 @@
+#1 src/other.ts:2
+2	function calleeFn() { return 2; }
+
+#2 src/calls.ts:2
+2	function calleeFn(): number { return 1; }
+
+#3 src/calls.ts:3
+3	function callerFn(): number { return calleeFn(); }
+
+#4 src/other.ts:1
+1	function helperFn() { return calleeFn(); }
+
+#5 src/unicode.ts:2
+2	note = "zqunicodecapture"

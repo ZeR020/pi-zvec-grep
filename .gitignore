@@ -1,0 +1,9 @@
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Local Pi settings and search indexes
+/.pi/
+/.zvec-grep/
+/.pi-zg-cache-locks/

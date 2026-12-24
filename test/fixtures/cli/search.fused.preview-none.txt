@@ -1,0 +1,14 @@
+#1 src/calls.ts:2
+2	function calleeFn(): number { return 1; }
+
+#2 src/other.ts:2
+2	function calleeFn() { return 2; }
+
+#3 src/calls.ts:1
+1	callsMarker = "zqcallscapture"
+
+#4 src/other.ts:1
+1	function helperFn() { return calleeFn(); }
+
+#5 src/calls.ts:3
+3	function callerFn(): number { return calleeFn(); }

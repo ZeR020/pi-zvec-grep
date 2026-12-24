@@ -1,0 +1,56 @@
+{
+  "name": "@zer020/pi-zvec-grep",
+  "version": "0.1.0",
+  "description": "Local code search for the Pi coding agent. Find code by meaning, search exact text, and trace callers and callees with zvec-grep.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ZeR020/pi-zvec-grep.git"
+  },
+  "homepage": "https://github.com/ZeR020/pi-zvec-grep#readme",
+  "bugs": { "url": "https://github.com/ZeR020/pi-zvec-grep/issues" },
+  "files": ["index.ts", "src/", "skills/", "CHANGELOG.md"],
+  "type": "module",
+  "pi": {
+    "extensions": ["./index.ts"],
+    "skills": ["./skills"]
+  },
+  "license": "MIT",
+  "keywords": [
+    "pi-coding-agent",
+    "pi-extension",
+    "pi-package",
+    "zvec-grep",
+    "code-search",
+    "semantic-search",
+    "hybrid-search",
+    "call-graph",
+    "local-embeddings",
+    "typescript"
+  ],
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/*.test.ts",
+    "check": "npm run typecheck && node --test test/*.test.ts",
+    "integration": "node --test test/*.integration.ts",
+    "acceptance": "node --test test/*.acceptance.ts",
+    "bench": "node bench/compare.ts"
+  },
+  "dependencies": {
+    "@zvec/zvec-grep": "0.3.1"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*",
+    "typebox": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "1.10.0",
+    "@earendil-works/pi-tui": "1.10.0",
+    "@types/node": "24.19.5",
+    "typebox": "1.3.27",
+    "typescript": "5.9.3"
+  }
+}

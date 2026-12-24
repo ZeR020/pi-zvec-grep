@@ -1,0 +1,39 @@
+#1 code.ts:1-3
+1	function zqEdge(): string {
+
+#2 edge.md:28-30
+heading: ZQEDGE trailing colon:
+heading_level: 2
+scope: ZQEDGE setext title
+28	## ZQEDGE trailing colon:
+
+#3 edge.md:32-34
+heading: ZQEDGE ünïcode ☃ heading
+heading_level: 2
+scope: ZQEDGE setext title
+32	## ZQEDGE ünïcode ☃ heading
+
+#4 edge.md:23-26
+heading: ZQEDGE setext subtitle
+heading_level: 2
+scope: ZQEDGE setext title
+23	ZQEDGE setext subtitle
+
+#5 edge.md:18-21
+heading: ZQEDGE setext title
+heading_level: 1
+18	ZQEDGE setext title
+
+#6 edge.md:10-12
+heading: ZQEDGE child of empty root
+heading_level: 3
+10	### ZQEDGE child of empty root
+
+#7 edge.md:1-8
+1	ZQEDGE empty heading paragraph follows.
+
+#8 edge.md:14-16
+heading: heading_level: 9 and scope: not metadata
+heading_level: 4
+scope: ZQEDGE child of empty root
+14	#### heading_level: 9 and scope: not metadata

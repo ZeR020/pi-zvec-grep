@@ -1,0 +1,3 @@
+# Native zg previews include a space after the line number even for empty lines.
+test/fixtures/cli/search.markdown-mixed.preview-short.txt -text whitespace=-blank-at-eol
+test/fixtures/cli/search.markdown-mixed.preview-full.txt -text whitespace=-blank-at-eol
